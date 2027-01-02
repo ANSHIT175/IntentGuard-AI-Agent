@@ -177,6 +177,6 @@ This decision flow reflects ArmorIQ-inspired intent-aware execution control, whe
 ---
 
 ✅  Project ready for evaluation and demonstrates intent-aware,
-policy-driven autonomous AI safety
+policy-driven autonomous AI safety.
 
 
